@@ -620,6 +620,26 @@
       "path": "verify_preservation.py",
       "bytes": 1004,
       "sha256": "4d2451185209940c6403d27f8b22f09543db755e94c7c44988f169386e8bd99b"
+    },
+    {
+      "path": "V1C01/tensor_contraction.py",
+      "bytes": 1120,
+      "sha256": "2c8d4d2fa5860f1caba85769e484a88d234fa6b60891d600fb74edfd0522b944"
+    },
+    {
+      "path": "V1C01/batched_scoring.py",
+      "bytes": 1603,
+      "sha256": "1bdd82a06e6285f80e3da5fd031e74441e83436528a867df066f7d5b69307267"
+    },
+    {
+      "path": "V1C02/linear_layer_gradient.py",
+      "bytes": 2286,
+      "sha256": "705db34fa4516a187bb0217ca74c48ac5fc25964f5eae8c3d647a7eda8fd3f94"
+    },
+    {
+      "path": "V1C02/covariant_polar.py",
+      "bytes": 1367,
+      "sha256": "6f7d9e01c9d326fa6704f1587fdb249fff230b2ef6533862c6450cbb01ec11e2"
     }
   ]
 }
